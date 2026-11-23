@@ -3,7 +3,7 @@
   <a href="https://louisschell.de">louisschell.de</a>
 </p>
 
-**At ARIS:** Systems engineering on [NICOLLIER](https://aris-space.ch/our-projects/nicollier/) and [HERMES](https://aris-space.ch/our-projects/hermes-2025/), coaching [ASTERIA](https://aris-space.ch/our-projects/asteria/). 
+**At ARIS:** Embedded Software, Systems Engineering, GNC across [NICOLLIER](https://aris-space.ch/our-projects/nicollier/), [HERMES](https://aris-space.ch/our-projects/hermes-2025/) and [ASTERIA](https://aris-space.ch/our-projects/asteria/). 
 
 **I enjoy:** Distributed systems, embedded systems, robotics systems built to last, as well as weird and fancy algorithms. 
 I am also interested in state estimation, wireless communication and control systems.
